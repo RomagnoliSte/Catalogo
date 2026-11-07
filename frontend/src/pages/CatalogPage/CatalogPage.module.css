@@ -1,0 +1,188 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--color-bg-page);
+  padding-bottom: 90px;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+}
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px 48px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.searchBarWrapper {
+  width: 100%;
+}
+
+.searchInputBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.searchInputBox:focus-within {
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 3px rgba(217, 83, 30, 0.12);
+}
+
+.searchIcon {
+  position: absolute;
+  left: 16px;
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  height: 48px;
+  padding: 0 80px 0 48px;
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  color: var(--color-text-title);
+}
+
+.searchInput::placeholder {
+  color: var(--color-text-light);
+}
+
+.searchClearBtn {
+  position: absolute;
+  right: 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+}
+
+.searchClearBtn:hover {
+  text-decoration: underline;
+}
+
+.metaBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 4px;
+}
+
+.countText {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.sortWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sortIcon {
+  color: var(--color-text-muted);
+}
+
+.sortSelect {
+  appearance: none;
+  background: transparent;
+  border: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-title);
+  cursor: pointer;
+  padding-right: 14px;
+}
+
+.sortSelect:focus {
+  outline: none;
+}
+
+.contentLayout {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.productsArea {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Grid Completo: 3 colunas em Desktop */
+.gridViewContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Modo Enxuto: Lista */
+.listViewContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.catalogEndNotice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px 20px 16px;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+}
+
+/* Responsividade: Tablet */
+@media (max-width: 992px) {
+  .contentLayout {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .gridViewContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Responsividade: Mobile (sempre 2 por linha) */
+@media (max-width: 600px) {
+  .container {
+    padding: 0 10px 32px 10px;
+    gap: 14px;
+  }
+
+  .gridViewContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding: 0 6px 28px 6px;
+  }
+
+  .gridViewContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+}
+

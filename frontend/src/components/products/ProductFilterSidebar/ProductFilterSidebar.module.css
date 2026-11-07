@@ -1,0 +1,122 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 250px;
+  flex-shrink: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+}
+
+.clearBtn {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  transition: all var(--transition-fast);
+}
+
+.clearBtn:hover {
+  text-decoration: underline;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sectionIcon {
+  color: var(--color-primary);
+}
+
+.sectionTitle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+}
+
+.vehicleFields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.simpleSearchWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.clearSimpleBtn {
+  font-size: 0.75rem;
+  color: var(--color-primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  align-self: flex-start;
+  padding: 0;
+  font-weight: 500;
+}
+
+.clearSimpleBtn:hover {
+  text-decoration: underline;
+}
+
+.radioList,
+.checkList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.radioItem,
+.checkItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.radioInput,
+.checkInput {
+  accent-color: var(--color-primary);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.radioLabel,
+.checkLabel {
+  font-size: 0.875rem;
+  color: var(--color-text-body);
+  transition: color var(--transition-fast);
+}
+
+.radioItem:hover .radioLabel,
+.checkItem:hover .checkLabel {
+  color: var(--color-primary);
+}
+
+@media (max-width: 992px) {
+  .sidebar {
+    display: none;
+  }
+}
+

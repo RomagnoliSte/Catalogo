@@ -1,0 +1,73 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+.sm {
+  font-size: 0.6875rem;
+  padding: 2px 6px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.md {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.success {
+  background-color: var(--color-success-bg);
+  color: var(--color-success-text);
+}
+
+.dot_success {
+  background-color: var(--color-success-text);
+}
+
+.danger {
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger-text);
+}
+
+.dot_danger {
+  background-color: var(--color-danger-text);
+}
+
+.warning {
+  background-color: var(--color-warning-bg);
+  color: var(--color-warning-text);
+}
+
+.dot_warning {
+  background-color: var(--color-warning-text);
+}
+
+.primary {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary-text);
+}
+
+.dot_primary {
+  background-color: var(--color-primary);
+}
+
+.neutral {
+  background-color: var(--color-badge-neutral-bg);
+  color: var(--color-badge-neutral-text);
+}
+
+.dot_neutral {
+  background-color: var(--color-badge-neutral-text);
+}
+

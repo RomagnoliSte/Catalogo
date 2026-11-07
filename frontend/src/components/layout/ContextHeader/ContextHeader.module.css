@@ -1,0 +1,123 @@
+.container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 0 16px 0;
+  width: 100%;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.breadcrumb {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  letter-spacing: -0.02em;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+}
+
+.clientBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.wrenchIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+}
+
+.clientInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.clientLabel {
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+}
+
+.clientName {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+}
+
+.trocarBtn {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  transition: all var(--transition-fast);
+}
+
+.trocarBtn:hover {
+  text-decoration: underline;
+}
+
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.modalDesc {
+  font-size: 0.9375rem;
+  color: var(--color-text-body);
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 0 12px 0;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .right {
+    width: 100%;
+  }
+
+  .clientBox {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+

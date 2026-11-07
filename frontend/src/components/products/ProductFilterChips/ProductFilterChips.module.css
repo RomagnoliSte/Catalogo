@@ -1,0 +1,224 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.chipsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chipButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 8px 12px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-title);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.chipButton:hover {
+  border-color: var(--color-primary);
+}
+
+.chipButtonActive {
+  background-color: var(--color-primary-light);
+  border-color: var(--color-primary);
+  color: var(--color-primary-text);
+}
+
+.chipSelectActive {
+  background-color: var(--color-primary-light);
+  border-color: var(--color-primary);
+  color: var(--color-primary-text);
+}
+
+.selectWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.chipSelect {
+  appearance: none;
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 8px 30px 8px 12px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-title);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.chipSelect:focus {
+  border-color: var(--color-primary);
+}
+
+.chipChevron {
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.selectWrapper .chipChevron {
+  position: absolute;
+  right: 10px;
+}
+
+.filterIconButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+}
+
+.filterIconButton:hover {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  border-color: var(--color-primary-border);
+}
+
+.vehicleBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 14px;
+  background-color: var(--color-primary-light);
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-align: left;
+}
+
+.vehicleBanner:hover {
+  filter: brightness(0.97);
+}
+
+.bannerLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.carIcon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.bannerInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.bannerLabel {
+  font-size: 0.625rem;
+  font-weight: 700;
+  color: var(--color-primary-text);
+  letter-spacing: 0.06em;
+}
+
+.bannerVehicle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-primary-text);
+}
+
+.bannerChevron {
+  color: var(--color-primary);
+}
+
+.modalBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filterSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filterSection h4 {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+}
+
+.modalSectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modalClearSmallBtn {
+  background: none;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  cursor: pointer;
+  padding: 0;
+}
+
+.modalClearSmallBtn:hover {
+  text-decoration: underline;
+}
+
+.modalOptionsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.modalCheckLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  color: var(--color-text-body);
+  cursor: pointer;
+  user-select: none;
+}
+
+.modalCheckLabel input {
+  accent-color: var(--color-primary);
+  width: 16px;
+  height: 16px;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+}
+
+@media (min-width: 993px) {
+  .container {
+    display: none;
+  }
+}
+
