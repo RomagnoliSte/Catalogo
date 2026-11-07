@@ -49,7 +49,7 @@ backend/src/
 ```
 
 - **S – Single Responsibility**: Cada classe e módulo tem uma responsabilidade única (controllers apenas tratam HTTP; use cases cuidam das regras de negócio; adapters consomem APIs externas).
-- **O – Open/Closed**: Adicionar um novo provedor de dados (ex: API CICOM) requer apenas criar uma nova classe que implementa `IProductProvider` e registrá-la na `ProductProviderFactory`, sem alterar código existente.
+- **O – Open/Closed**: Adicionar um novo provedor de dados (ex: AUTO API) requer apenas criar uma nova classe que implementa `IProductProvider` e registrá-la na `ProductProviderFactory`, sem alterar código existente.
 - **L – Liskov Substitution**: `DummyJsonAdapter`, `FakeStoreAdapter` e qualquer futuro adapter podem ser substituídos sem que o restante da aplicação note diferença.
 - **I – Interface Segregation**: O contrato `IProductProvider` possui métodos coesos e bem definidos.
 - **D – Dependency Inversion**: Use cases dependem de abstrações (`IProductProvider`), não de implementações concretas externas.
@@ -65,7 +65,7 @@ Como as APIs públicas gratuitas (`DummyJSON` e `FakeStore`) disponibilizam cat�
 
 ---
 
-## 🎨 Funcionalidades de Interface (Frontend)
+## Funcionalidades de Interface (Frontend)
 
 1. **Autenticação Demo**:
    - Tela de Login responsiva com split-screen em desktop, card centralizado em tablet e mobile.
@@ -96,7 +96,7 @@ Como as APIs públicas gratuitas (`DummyJSON` e `FakeStore`) disponibilizam cat�
 
 ---
 
-## 📂 Estrutura de Pastas
+## Estrutura de Pastas
 
 ```
 CALOGO/
@@ -143,7 +143,7 @@ CALOGO/
 
 ---
 
-## ⚙️ Pré-requisitos e Instalação
+## Pré-requisitos e Instalação
 
 ### Requisitos:
 
@@ -196,7 +196,7 @@ VITE_API_URL=http://localhost:3001/api
 
 ---
 
-## 🏃 Como Executar a Aplicação
+## Como Executar a Aplicação
 
 ### Executar Backend e Frontend Simultaneamente:
 
@@ -224,7 +224,7 @@ npm run dev
 
 ---
 
-## 🔄 Como Alternar o Provedor de Produtos
+## Como Alternar o Provedor de Produtos
 
 Para alternar entre **DummyJSON** e **FakeStore**:
 
@@ -245,7 +245,7 @@ Para alternar entre **DummyJSON** e **FakeStore**:
 
 ---
 
-## 🔌 Como Adicionar um Novo Provedor de Dados (Futura API CICOM)
+## Como Adicionar um Novo Provedor de Dados (Futura API)
 
 Pelo padrão **Adapter** e ao princípio **Open/Closed**:
 
@@ -259,18 +259,18 @@ Pelo padrão **Adapter** e ao princípio **Open/Closed**:
      ProductListResponse,
    } from "../../domain/entities/Product.js";
 
-   export class CicomApiAdapter implements IProductProvider {
-     public readonly name = "cicom";
+   export class AutoApiAdapter implements IProductProvider {
+     public readonly name = "AUTO";
 
      async getProducts(
        params: ProductQueryParams,
      ): Promise<ProductListResponse> {
-       // Consome a API própria da CICOM
+       // Consome uma API própria 
        // Retorna a lista normalizada no modelo Product
      }
 
      async getProductById(id: string): Promise<Product | null> {
-       // Busca o produto pelo ID na API CICOM
+       // Busca o produto pelo ID na API
      }
 
      // Implemente getCategories, getBrands e getVehicles
@@ -279,15 +279,15 @@ Pelo padrão **Adapter** e ao princípio **Open/Closed**:
 
 2. Registre o novo adaptador no switch de `backend/src/infrastructure/providers/ProductProviderFactory.ts`:
    ```typescript
-   case 'cicom':
-     this.instance = new CicomApiAdapter();
+   case 'Autoapi':
+     this.instance = new AutoApiAdapter();
      break;
    ```
-3. Configure `PRODUCT_PROVIDER=cicom` no `.env`. Nenhuma linha do frontend precisará ser alterada!
+3. Configure `PRODUCT_PROVIDER=autoapi` no `.env`. Nenhuma linha do frontend precisará ser alterada!
 
 ---
 
-## 🧪 Como Executar os Testes
+## Como Executar os Testes
 
 Execute a suíte de testes de ambos os pacotes:
 
