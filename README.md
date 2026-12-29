@@ -96,53 +96,6 @@ Como as APIs públicas gratuitas (`DummyJSON` e `FakeStore`) disponibilizam cat�
 
 ---
 
-## Estrutura de Pastas
-
-```
-CALOGO/
-├── backend/
-│   ├── src/
-│   │   ├── config/             # Configurações de ambiente validadas com Zod
-│   │   ├── domain/             # Entidades (Product, User, Vehicle) e contratos
-│   │   ├── application/        # Use cases (GetProducts, AuthenticateUser, etc.)
-│   │   ├── infrastructure/     # Adapters (DummyJSON, FakeStore), Auth JWT, Pino Logger
-│   │   ├── presentation/       # Controllers, Middlewares, Rotas, Swagger
-│   │   ├── app.ts              # Configuração do Express
-│   │   └── server.ts           # Inicialização do servidor
-│   ├── tests/                  # Testes unitários do backend
-│   ├── .env.example
-│   ├── tsconfig.json
-│   └── package.json
-│
-├── frontend/
-│   ├── src/
-│   │   ├── app/                # App.tsx, router.tsx, providers.tsx
-│   │   ├── components/
-│   │   │   ├── common/         # Button, Input, Select, ToggleSwitch, Badge, Stepper, Modal, etc.
-│   │   │   ├── layout/         # Navbar, ContextHeader, StickyCartBar, MobileBottomNav
-│   │   │   └── products/       # ProductCardGrid, ProductCardList, ProductFilterSidebar, etc.
-│   │   ├── contexts/           # AuthContext, DisplayPreferencesContext, OrderContext, ThemeContext, VehicleContext
-│   │   ├── pages/              # LoginPage, CatalogPage, ProductDetailPage, ExibicaoPage
-│   │   ├── services/           # api.ts, authService.ts, productService.ts
-│   │   ├── styles/             # variables.css (tokens Light & Dark), global.css
-│   │   ├── types/              # Definições TypeScript
-│   │   ├── utils/              # formatters.ts
-│   │   ├── main.tsx
-│   │   └── vite-env.d.ts
-│   ├── tests/                  # Testes unitários do frontend
-│   ├── .env.example
-│   ├── vite.config.ts
-│   ├── tsconfig.json
-│   └── package.json
-│
-├── docs/                       # Arquivos e imagens de design de referência
-├── package.json                # Monorepo NPM Workspaces
-├── .gitignore
-└── README.md
-```
-
----
-
 ## Pré-requisitos e Instalação
 
 ### Requisitos:
